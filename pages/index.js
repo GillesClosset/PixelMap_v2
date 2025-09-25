@@ -82,7 +82,7 @@ export default function Home() {
     // Print: open isolated window, inject minimal CSS and perfect alignment using aspect-ratio
     function onPrint() {
         if (!imageSrc || !pixelMap) {
-            alert('Veuillez d\\'abord charger une image et générer la carte de pixels.');
+            alert("Veuillez d'abord charger une image et générer la carte de pixels.");
             return;
         }
         const w = pixelMap[0].length;
@@ -133,7 +133,7 @@ export default function Home() {
 
         const win = window.open('', '_blank');
         if (!win) {
-            alert('Impossible d\'ouvrir la fenêtre d\\'impression (bloqueur de popups?).');
+            alert("Impossible d\'ouvrir la fenêtre d'impression (bloqueur de popups?).");
             return;
         }
         win.document.write(html);
