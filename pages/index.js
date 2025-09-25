@@ -20,7 +20,8 @@ export default function Home() {
             extractPixelMap(img);
         };
         img.onerror = () => {
-            alert('Impossible de charger l\\'image.');
+            alert("Impossible de charger l'image.");
+
         };
         img.src = url;
     }
